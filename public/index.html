@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ko="구라메구리 반샤쿠초|술도가와 차세대 사케 팬을 잇는 기록 미디어" data-desc-ko="술도가와 차세대 사케 팬을 잇는 기록 미디어. 취재·PR·이벤트 협력 문의는 이쪽으로." data-title-en="Kura-meguri Banshakucho | A documentary media connecting sake breweries with the next generation of sake fans" data-desc-en="A documentary media connecting sake breweries with the next generation of sake fans. PR, press and event collaboration inquiries welcome.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>蔵めぐり晩酌帖|酒蔵と次世代の日本酒ファンをつなぐ記録メディア</title>
+<meta name="claude:search" content="日本酒の発信者向け企業用ホームページ(日本語/韓国語/英語切り替え付き)。酒蔵の記録メディアとして、プロフィール、数字、読者属性、メニューと料金、PR表記と飲酒配慮の方針、問い合わせ枠を並べた1ページ構成。和紙色の地に藍と朱を使った和風の配色で、仮置きの数字は朱のマーカーで表示。メディアキット、ポートフォリオサイトとも呼べる。">
+<meta name="description" content="酒蔵と次世代の日本酒ファンをつなぐ記録メディア。取材・PR・イベント協力のご相談はこちら。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600;800&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Google tag (gtag.js):GA4 測定ID G-143ZGRCX2E -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-143ZGRCX2E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-143ZGRCX2E');</script>
+</head>
+<body>
+
+<!-- 多言語:data-ko=韓国語、data-en=英語。JSで日本語(元の中身)と入れ替える。韓国語はネイティブチェック待ち -->
+
+<!-- 年齢確認(20歳以上)。ゲート文は日/韓/英。「はい」を押すとこの端末に記憶(localStorage) -->
+<div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="ag-title">
+  <div class="ag-box">
+    <span class="seal">酒</span>
+    <h2 id="ag-title" data-ko="20세 이상이십니까?" data-en='Are you 20 or older?'>20歳以上ですか?</h2>
+    <p class="ag-text" data-ko="이 사이트는 사케에 관한 정보를 다루며, 20세 이상을 위한 사이트입니다. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다." data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="ag-btns">
+      <button type="button" id="ag-yes" class="btn" data-ko="예, 20세 이상입니다" data-en="Yes, I'm 20 or older">はい、20歳以上です</button>
+      <button type="button" id="ag-no" class="btn ghost" data-ko="아니요" data-en='No'>いいえ</button>
+    </div>
+    <p class="ag-denied" id="ag-denied" hidden data-ko="죄송합니다. 이 사이트는 20세 이상만 이용할 수 있습니다." data-en='Sorry, this site is for visitors aged 20 and over.'>申し訳ありません。このサイトは20歳以上の方のみご利用いただけます。</p>
+    <span class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button>
+    </span>
+  </div>
+</div>
+
+<div class="age-bar" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 본 사이트는 20세 이상을 위한 정보를 포함합니다." data-en='Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. This site contains information intended for adults aged 20 and over.'>お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。当サイトは20歳以上の方向けの情報を含みます。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="seal">酒</span><span data-ko="구라메구리 반샤쿠초" data-en='Kura-meguri Banshakucho'>蔵めぐり晩酌帖</span></a>
+    <nav>
+      <a href="#about" data-ko="프로필" data-en='Profile'>プロフィール</a>
+      <a href="#numbers" data-ko="독자" data-en='Audience'>読者</a>
+      <a href="#works" data-ko="실적" data-en='Works'>実績</a>
+      <a href="#menu" data-ko="메뉴" data-en='Menu'>メニュー</a>
+      <a href="#policy" data-ko="방침" data-en='Policy'>方針</a>
+      <a href="#contact" data-ko="문의" data-en='Contact'>お問い合わせ</a>
+      <a href="kura.html" data-ko="방문한 술도가" data-en='Breweries'>訪問した酒蔵</a>
+      <a href="mediakit.html" data-ko="미디어 키트" data-en='Media kit'>メディアキット</a>
+      <span class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button>
+      </span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language">
+      <button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button>
+    </span>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <h1 class="vtitle" data-ko="술도가를 걷고, 기록하다" data-en='Walk the sakagura. Record them.'>酒蔵を歩き、記す。</h1>
+    <div>
+      <p class="eyebrow">SAKAGURA JOURNAL</p>
+      <p class="catch" data-ko="술도가와 차세대 사케 팬을 잇는 기록 미디어" data-en='A documentary media connecting sake breweries with the next generation of sake fans'>酒蔵と次世代の日本酒ファンをつなぐ記録メディア</p>
+      <p class="lead" data-ko="전국의 술도가를 직접 찾아가 사진과 지도, 이야기로 기록합니다. 사케를 ‘고를 수 있고, 갈 수 있는’ 것으로 바꾸는 콘텐츠로, 20~30대 새로운 독자에게 술도가의 매력을 전합니다." data-en='I visit sake breweries across Japan and record them in photos, maps and stories. By turning sake into something you can choose and actually go visit, I bring the appeal of breweries to a new readership in their 20s and 30s.'>全国の酒蔵を訪ね、写真と地図と物語で記録。日本酒を「選べる・行ける」に変える発信で、20〜30代の新しい読者に酒蔵の魅力を届けます。</p>
+      <a class="btn" href="#contact" data-ko="PR·취재 문의" data-en='PR &amp; Press Inquiries'>PR・取材のご相談</a>
+      <a class="btn ghost" href="#menu">MENU</a>
+    </div>
+    <div class="avatar-slot"><span class="stamp">酒</span><img src="avatar.jpg" alt="水彩画風のイラストアバター。藍色の円を背に、緑のマフラーと和装で酒杯を手にほほえむ男性。上に「蔵」の字" width="1080" height="1080" data-ko-alt="수채화풍 일러스트 아바타. 남색 원을 배경으로 녹색 머플러와 일본 전통 복장 차림에 술잔을 들고 미소 짓는 남성. 위에 ‘蔵’ 글자" data-en-alt="Watercolor-style illustrated avatar: a smiling man in a green scarf and Japanese-style clothing holding a sake cup, against an indigo circle with the character 蔵 above"></div>
+  </div>
+</div>
+
+<div class="ticker"><div>酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ </div></div>
+
+<section id="about">
+  <div class="wrap">
+    <p class="idx">壱</p>
+    <h2>ABOUT</h2>
+    <p class="sub" data-ko="프로필" data-en='Profile'>プロフィール</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3 data-ko='구라메구리 반샤쿠초|쓰쿠모 다로' data-en='Kura-meguri Banshakucho|Tsukumo Taro'>蔵めぐり晩酌帖|九十九 太郎</h3>
+        <p data-ko="전국의 술도가를 돌며 사케를 ‘고를 수 있고, 갈 수 있는’ 것으로 바꾸는 기록을 Instagram·Threads·note에서 소개하고 있습니다." data-en="I tour sake breweries across Japan and share records that make sake something you can choose and go visit on Instagram, Threads and note.">全国の酒蔵を巡り、日本酒を「選べる・行ける」に変える記録を、Instagram・Threads・noteで発信しています。</p>
+      </div>
+      <div class="card">
+        <h3 data-ko="콘텐츠의 축" data-en='What I Focus On'>発信の軸</h3>
+        <ul class="check">
+          <li data-ko="직접 체험: 실제로 방문한 술도가의 사진과 기록" data-en='First-hand experience: photos and records from breweries I actually visited'>一次体験:実際に訪れた酒蔵の写真と記録</li>
+          <li data-ko="지식의 번역: 라벨과 용어를 초보자도 알기 쉽게 해설" data-en='Translating knowledge: labels and terms explained for beginners'>知識の翻訳:ラベルや用語を、初心者にも分かる言葉で解説</li>
+          <li data-ko="계절과 음식: 시즌 술과 페어링 제안" data-en='Seasons and food: seasonal sake and pairing ideas'>季節と食:旬の酒と、料理との組み合わせの提案</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="numbers" class="alt">
+  <div class="wrap">
+    <p class="idx">弐</p>
+    <h2>AUDIENCE</h2>
+    <p class="sub" data-ko="매체별 수치 ― 준비 중입니다. 실적이 나오는 대로 매월 갱신합니다" data-en="Numbers by platform ― coming soon. Updated monthly once actual results are available">媒体別の数字 ― 準備中です。実績が出しだい、毎月更新します</p>
+    <div class="grid g3 stats stats-4">
+      <div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="Instagram 팔로워" data-en='Instagram followers'>Instagram フォロワー</div></div>
+      <div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="Threads 팔로워" data-en='Threads followers'>Threads フォロワー</div></div>
+      <div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="note 팔로워" data-en='note followers'>note フォロワー</div></div>
+      <div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="월간 HP 방문 수" data-en='Monthly site visits'>月間HP訪問数</div></div>
+    </div>
+    <h3 class="t" data-ko="READERS 독자 속성" data-en='READERS'>READERS 読者属性</h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th data-ko="항목" data-en='Item'>項目</th><th data-ko="내용(측정 후 기재)" data-en='Details (to be filled after measurement)'>内容(計測後に記入)</th></tr>
+      <tr><td data-ko="연령대" data-en='Age'>年代</td><td data-ko="준비 중" data-en="Coming soon">準備中</td></tr>
+      <tr><td data-ko="성별" data-en='Gender'>性別</td><td data-ko="준비 중" data-en="Coming soon">準備中</td></tr>
+      <tr><td data-ko="지역" data-en='Region'>地域</td><td data-ko="준비 중" data-en="Coming soon">準備中</td></tr>
+      <tr><td data-ko="참여도" data-en='Engagement'>エンゲージメント</td><td data-ko="준비 중" data-en="Coming soon">準備中</td></tr>
+    </table>
+    </div>
+    <p class="note" data-ko="상정 독자: 와인·위스키 등 다른 술은 즐기지만 사케는 아직 어려운 25~34세, 술도가 여행을 고려하는 층(추정. 측정 후 실제 수치로 교체합니다)" data-en='Intended readers: people aged 25–34 who enjoy wine or whisky but find sake hard to approach, and those considering a brewery trip (estimate; to be replaced with measured figures)'>想定する主な読者:ワインやウイスキーは飲むが日本酒はまだ難しいと感じる25〜34歳、酒蔵旅行を考える層(推定。計測後に実数へ置き換えます)</p>
+  </div>
+</section>
+
+<section id="record">
+  <div class="wrap">
+    <p class="idx">参</p>
+    <h2>FIELD RECORD</h2>
+    <p class="sub" data-ko="방문 수·자격" data-en='Visits &amp; Qualifications'>訪問数・資格</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3 data-ko="방문한 술도가" data-en='Breweries visited'>訪問した酒蔵</h3>
+        <p data-ko="누계 방문 수는 준비 중입니다." data-en="The total number of visits is coming soon.">累計の訪問数は準備中です。</p>
+        <p class="note" data-ko='목록과 지도는 <a href="kura.html">방문한 술도가 페이지</a>를 확인해 주세요.' data-en='See the <a href="kura.html">breweries page</a> for the list and map.'>一覧と地図は<a href="kura.html">訪問した酒蔵のページ</a>をご覧ください。</p>
+      </div>
+      <div class="card">
+        <h3 data-ko="자격·학습" data-en='Qualifications &amp; Study'>資格・学習</h3>
+        <p data-ko="준비 중" data-en="Coming soon">準備中</p>
+        <p class="note" data-ko="자격은 실제로 취득·학습 중인 것만 기재합니다." data-en='Only qualifications I actually hold or am actively studying for are listed.'>資格は実際に取得・学習しているものだけを記載します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="alt">
+  <div class="wrap">
+    <p class="idx">肆</p>
+    <h2>WORKS</h2>
+    <p class="sub" data-ko="실적·사례" data-en='Results &amp; Case Studies'>実績・事例</p>
+    <div class="card"><p data-ko="준비 중" data-en="Coming soon">準備中</p></div>
+    <p class="note" data-ko="의뢰 실적이 없는 동안은 자체 기획 게시물·기사를 게재합니다. 의뢰처 게재는 허가를 받은 경우에만 합니다." data-en='Until I have client work, I will show self-initiated posts and articles. Clients are named only with their permission.'>案件実績がない間は、自主企画の投稿・記事を掲載します。相手先の掲載は許可を得た場合のみです。</p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <p class="idx">伍</p>
+    <h2>MENU</h2>
+    <p class="sub" data-ko="메뉴와 요금 ― 내용에 따라 개별 견적을 드립니다" data-en='Menu &amp; Pricing ― Quotes are provided individually based on the scope of work'>メニューと料金 ― 内容に応じて個別にお見積もりします</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th data-ko="메뉴" data-en='Menu'>メニュー</th><th data-ko="내용" data-en='Details'>内容</th><th data-ko="요금" data-en='Price'>料金</th></tr>
+      <tr><td data-ko='Instagram 피드 게시물' data-en='Instagram feed post'>Instagram フィード投稿</td><td data-ko='사진·도해 캐러셀 1게시물' data-en='One photo / infographic carousel post'>写真・図解カルーセル1投稿</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='Instagram 릴스' data-en='Instagram Reel'>Instagram リール</td><td data-ko='촬영·편집 포함, 1편' data-en='Shooting and editing included, 1 video'>撮影・編集込み、1本</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='Instagram 스토리' data-en='Instagram Stories'>Instagram ストーリーズ</td><td data-ko='1회분(여러 장 가능)' data-en='One set (multiple frames)'>1回分(複数枚可)</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='note 기사' data-en='note article'>note 記事</td><td data-ko='취재 기사·방문기, 1편' data-en='Feature or visit report, 1 article'>取材記事・訪問記、1本</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='Threads 게시물' data-en='Threads post'>Threads 投稿</td><td data-ko='텍스트·이미지 게시물, 1건' data-en='Text or image post, 1 post'>テキスト・画像投稿、1件</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='술도가 개방·이벤트 홍보와 방문 리포트' data-en='Open-brewery &amp; event promotion and attendance report'>酒蔵開き・イベント告知と来場レポート</td><td data-ko='홍보 게시물과 당일 리포트(교통비·숙박비는 실비)' data-en='Promotional post and on-the-day report (travel and accommodation at cost)'>告知投稿と当日のレポート(交通費・宿泊費は実費)</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='술도가 취재·방문 리포트' data-en='Brewery visit &amp; coverage report'>酒蔵取材・訪問レポート</td><td data-ko='현장 취재와 게시물·기사를 통한 소개(교통비·숙박비는 실비)' data-en='On-site visit with a post or article (travel and accommodation at cost)'>現地取材と、投稿・記事での紹介(交通費・宿泊費は実費)</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='제품 제공·리뷰' data-en='Product provision &amp; review'>商品提供・レビュー</td><td data-ko='제공받은 제품의 리뷰' data-en='Review of the provided product'>提供いただいた商品のレビュー</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-ko='2차 이용' data-en='Secondary use'>二次利用</td><td data-ko='광고·자사 사이트 등에 사진·영상 전용' data-en='Reuse of photos and videos in ads or your own site'>広告・自社サイトなどへの写真・動画の転用</td><td data-ko='견적 문의' data-en='Quote on request'>お見積もり</td></tr>
+    </table>
+    </div>
+    <p class="note" data-ko="※ 내용·시기·매체·2차 이용 범위에 따라 개별 견적을 드립니다. 예산도 편하게 상담해 주세요. ※ 제품 제공·무상 의뢰의 경우에도 PR 표기를 합니다." data-en="* Quotes are provided individually based on the content, timing, platform and scope of secondary use. Feel free to share your budget. * Even for product provision or unpaid requests, I always add a PR disclosure.">※ 内容・時期・媒体・二次利用の範囲に応じて、個別にお見積もりします。ご予算もお気軽にご相談ください。 ※ 商品提供・無償でのご依頼でも、PR表記を付けます。</p>
+  </div>
+</section>
+
+<section id="policy" class="alt">
+  <div class="wrap">
+    <p class="idx">陸</p>
+    <h2>POLICY</h2>
+    <p class="sub" data-ko="PR 표기와 음주 배려 방침" data-en='PR Disclosure &amp; Responsible Drinking Policy'>PR表記と飲酒配慮の方針</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3 data-ko="PR 표기" data-en='PR disclosure'>PR表記</h3>
+        <ul class="check">
+          <li data-ko="의뢰·제품 제공을 받은 게시물은 첫머리에 ‘PR’을 명시하고, 각 매체의 제휴 표시 기능도 사용합니다" data-en='Posts made on request or with provided products start with “PR”, and I also use each platform’s paid-partnership label'>ご依頼・商品提供を受けた投稿は、冒頭に「PR」と明示し、各媒体のタイアップ表示機能も使用します</li>
+          <li data-ko="감상은 제 말로 쓰고, 사실은 출처를 확인한 후 게재합니다" data-en='Impressions are written in my own words, and facts are published after checking sources'>感想は自分の言葉で書き、事実は出典を確認して掲載します</li>
+          <li data-ko="내용의 사전 확인은 사실 오류 점검을 목적으로 합니다" data-en='Pre-publication review is for correcting factual errors only'>内容の事前確認は事実誤認のチェックを目的とします</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-ko="음주에 대한 배려" data-en='Responsible drinking'>飲酒への配慮</h3>
+        <ul class="check">
+          <li data-ko="20세 미만을 겨냥한 표현은 하지 않습니다" data-en='No content aimed at people under 20'>20歳未満の方に向けた表現は行いません</li>
+          <li data-ko="각 게시물에 ‘술은 20세가 된 후에’ 등의 주의 문구를 넣습니다" data-en='Each post carries a notice such as “Drink only when you are of legal age”'>各投稿に「お酒は20歳になってから」等の注意表示を入れます</li>
+          <li data-ko="Instagram 제휴 게시물에는 연령 제한을 설정합니다" data-en='Age restrictions are applied to Instagram paid-partnership posts'>Instagramのタイアップ投稿には年齢制限を設定します</li>
+          <li data-ko="음주 강요·과음·원샷을 연상시키는 표현은 하지 않습니다" data-en='No content that suggests pressuring others to drink, heavy drinking or chugging'>飲酒の強要・多量飲酒・一気飲みを連想させる表現はしません</li>
+          <li data-ko="되팔기(리셀)나 투기를 부추기는 게시물은 하지 않습니다" data-en='No posts that encourage reselling or speculation'>転売や投機をあおる投稿はしません</li>
+          <li data-ko="건강에 좋다는 등 효능을 단정하는 표현은 하지 않습니다" data-en='No claims that sake is good for health or has other effects'>「健康によい」など、効能を断定する表現はしません</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note" data-ko="기업 고유의 가이드라인이 있는 경우 사전에 알려 주세요." data-en='If your company has its own guidelines, please let me know in advance.'>企業様の独自ガイドラインがある場合は、事前にお知らせください。</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="idx">漆</p>
+    <h2>CONTACT</h2>
+    <p class="sub" data-ko="문의 ― PR·취재·이벤트 협력·미디어 키트 요청" data-en='Contact ― PR, press, event collaboration and media kit requests'>お問い合わせ ― PR・取材・イベント協力・メディアキットのご依頼</p>
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfdGoxpzksqkqrLTgcL2kTkTc02pnAS3IedEstUbMrPEM-C6Q/viewform?embedded=true" title="お問い合わせフォーム" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0" loading="lazy" style="border:1px solid var(--ai);background:#fff;margin:24px 0 8px">読み込んでいます…</iframe>
+    <p style="margin:8px 0 24px"><a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfdGoxpzksqkqrLTgcL2kTkTc02pnAS3IedEstUbMrPEM-C6Q/viewform" target="_blank" rel="noopener" data-ko="폼이 표시되지 않으면 새 탭에서 열기" data-en="If the form does not show, open it in a new tab">フォームが表示されないときは、別のタブで開く</a></p>
+    <p class="note" data-ko="폼은 Google 폼입니다. 입력하신 정보의 취급은 &lt;a href=&quot;privacy.html&quot;&gt;개인정보 처리방침&lt;/a&gt;을 확인해 주세요." data-en="The form is provided by Google Forms. For how your information is handled, please see the &lt;a href=&quot;privacy.html&quot;&gt;Privacy policy&lt;/a&gt;.">フォームはGoogleフォームです。入力いただく情報の取り扱いは、<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+    <p data-ko='이메일 문의: <a href="mailto:kurabanshaku@gmail.com">kurabanshaku@gmail.com</a>' data-en='Email: <a href="mailto:kurabanshaku@gmail.com">kurabanshaku@gmail.com</a>'>メールでのご連絡:<a href="mailto:kurabanshaku@gmail.com">kurabanshaku@gmail.com</a></p>
+    <p class="note" data-ko='<a href="mediakit.html">미디어 키트</a> / <a href="privacy.html">개인정보 처리방침</a> / SNS: Instagram·Threads·note(준비 중)' data-en='<a href="mediakit.html">Media kit</a> / <a href="privacy.html">Privacy policy</a> / Social: Instagram, Threads, note (Coming soon)'><a href="mediakit.html">メディアキット</a> / <a href="privacy.html">プライバシーポリシー</a> / SNS:Instagram・Threads・note(準備中)</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en='Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.'>お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <p class="flinks"><a href="index.html" data-ko="홈" data-en='Home'>ホーム</a><a href="kura.html" data-ko="방문한 술도가" data-en='Breweries'>訪問した酒蔵</a><a href="mediakit.html" data-ko="미디어 키트" data-en='Media kit'>メディアキット</a><a href="privacy.html" data-ko="개인정보 처리방침" data-en='Privacy policy'>プライバシーポリシー</a></p>
+    <p data-ko='© 2026 구라메구리 반샤쿠초|쓰쿠모 다로 / 본 사이트의 사진·글의 무단 전재 및 이용을 금합니다.' data-en='© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.'>© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ko="방문한 술도가|구라메구리 반샤쿠초" data-desc-ko="방문한 술도가의 목록과 지도. 방문 시기, 견학 여부, 기록 링크를 게재합니다." data-title-en="Breweries visited | Kura-meguri Banshakucho" data-desc-en="A list and map of the sake breweries visited, with visit dates, tour status and links to the records.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>訪問した酒蔵|蔵めぐり晩酌帖</title>
+<meta name="claude:search" content="日本酒系クリエイターのホームページの子ページ。訪問した酒蔵の一覧表と地図の埋め込み枠、掲載ルールを並べたページ。和紙色の地に藍と朱を使った和風の配色で、仮置きの項目は朱のマーカーで表示。日本語・韓国語・英語の切り替え付き。">
+<meta name="description" content="訪問した酒蔵の一覧と地図。訪問時期、見学の有無、記録へのリンクを掲載します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600;800&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Google tag (gtag.js):GA4 測定ID G-143ZGRCX2E -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-143ZGRCX2E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-143ZGRCX2E');</script>
+</head>
+<body>
+
+<!-- 多言語:data-ko=韓国語、data-en=英語。app.jsで日本語(元の中身)と入れ替える。韓国語はネイティブチェック待ち -->
+
+<!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
+<div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="ag-title">
+  <div class="ag-box">
+    <span class="seal">酒</span>
+    <h2 id="ag-title" data-ko="20세 이상이십니까?" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="ag-text" data-ko="이 사이트는 사케에 관한 정보를 다루며, 20세 이상을 위한 사이트입니다. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다." data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="ag-btns">
+      <button class="btn" type="button" id="ag-yes" data-ko="예, 20세 이상입니다" data-en="Yes, I&#x27;m 20 or older">はい、20歳以上です</button>
+      <button class="btn ghost" type="button" id="ag-no" data-ko="아니요" data-en="No">いいえ</button>
+    </div>
+    <p class="ag-denied" id="ag-denied" hidden data-ko="죄송합니다. 이 사이트는 20세 이상만 이용할 수 있습니다." data-en="Sorry, this site is for visitors aged 20 and over.">申し訳ありません。このサイトは20歳以上の方のみご利用いただけます。</p>
+    <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+  </div>
+</div>
+
+<div class="age-bar" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 본 사이트는 20세 이상을 위한 정보를 포함합니다." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. This site contains information intended for adults aged 20 and over.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。当サイトは20歳以上の方向けの情報を含みます。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="seal">酒</span><span data-ko="구라메구리 반샤쿠초" data-en="Kura-meguri Banshakucho">蔵めぐり晩酌帖</span></a>
+    <nav>
+      <a href="index.html" data-ko="홈" data-en="Home">ホーム</a><a href="kura.html" data-ko="방문한 술도가" data-en="Breweries">訪問した酒蔵</a><a href="mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="privacy.html" data-ko="개인정보" data-en="Privacy">プライバシー</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+  </div>
+</header>
+
+<main id="top" class="subpage">
+<section>
+  <div class="wrap">
+    <p class="idx">FIELD RECORD</p>
+    <h1 class="h1">KURA LIST</h1>
+    <p class="sub" data-ko="방문한 술도가 기록" data-en="Record of visited breweries">訪問した酒蔵の記録</p>
+    <div class="grid g3">
+      <div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="방문한 술도가 수" data-en="Breweries visited">訪問した酒蔵の数</div></div><div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="그중 견학한 수" data-en="Of which with a tour">うち見学した数</div></div><div class="card stat"><div class="num soon" data-ko="준비 중" data-en="Coming soon">準備中</div><div class="label" data-ko="방문한 도도부현" data-en="Prefectures visited">訪れた都道府県</div></div>
+    </div>
+    <h2 class="t2"><span data-ko="MAP" data-en="MAP">MAP</span></h2>
+    <div class="form-slot">
+      <p data-ko="지도는 준비 중입니다." data-en="The map is coming soon.">地図は準備中です。</p>
+    </div>
+    <h2 class="t2"><span data-ko="LIST" data-en="LIST">LIST</span></h2>
+    <div class="table-wrap">
+    <table>
+      <tr><th data-ko="술도가" data-en="Brewery">酒蔵</th><th data-ko="소재지" data-en="Location">所在地</th><th data-ko="방문 시기" data-en="Visited">訪問時期</th><th data-ko="견학" data-en="Tour">見学</th><th data-ko="기록" data-en="Record">記録</th></tr>
+      <tr><td colspan="5" data-ko="준비 중" data-en="Coming soon">準備中</td></tr>
+    </table>
+    </div>
+    <h2 class="t2"><span data-ko="RULES" data-en="RULES">RULES</span></h2>
+    <div class="card"><ul class="check"><li data-ko="사진은 촬영·게재 허가를 받은 것만 사용합니다. 술도가 안에서는 촬영이 가능한 장소를 확인합니다." data-en="Photos are used only where permission to take and publish them has been given. Inside a brewery, I check where photography is allowed.">写真は、撮影・掲載の許可を得たものだけを使います。蔵の中は、撮影してよい場所を確認します。</li><li data-ko="견학 가능 여부·예약 방법·요금·술도가 개방 일정은 바뀔 수 있습니다. 방문 전에 반드시 술도가의 공식 정보를 확인해 주세요." data-en="Tour availability, booking methods, prices and open-brewery dates can change. Please check the brewery’s official information before you go.">見学の可否・予約の方法・料金・蔵開きの日程は変わります。お出かけの前に、必ず酒蔵の公式情報をご確認ください。</li><li data-ko="술도가를 방문할 때는 전철이나 버스를 이용하고, 운전하는 사람은 술을 마시지 마세요." data-en="When visiting a brewery, use trains or buses, and do not drink if you are driving.">蔵を訪ねるときは、電車やバスを使い、運転する人はお酒を飲まないでください。</li><li data-ko="방문 시기는 안전을 위해 공개를 늦춰서 알려드리는 경우가 있습니다." data-en="For safety, visit dates may be published with a delay.">訪問時期は、安全のため公開をずらしてお知らせすることがあります。</li><li data-ko="기사 내 사실은 공식 사이트 등에서 확인한 후 게재합니다." data-en="Facts in articles are published after checking official sources.">記事内の事実は、公式サイトなどで確認したうえで掲載します。</li></ul></div>
+    <p style="margin-top:28px"><a href="index.html" data-ko="HP 첫 화면으로 돌아가기" data-en="Back to the home page">HPのトップへ戻る</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <p class="flinks"><a href="index.html" data-ko="홈" data-en="Home">ホーム</a><a href="kura.html" data-ko="방문한 술도가" data-en="Breweries">訪問した酒蔵</a><a href="mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy policy">プライバシーポリシー</a></p>
+    <p data-ko="© 2026 구라메구리 반샤쿠초|쓰쿠모 다로 / 본 사이트의 사진·글의 무단 전재 및 이용을 금합니다." data-en="© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
