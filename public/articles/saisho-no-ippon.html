@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最初の一本は地元の蔵から|蔵めぐり晩酌帖</title>
+<meta name="description" content="泉佐野唯一の酒蔵、北庄司酒造店を訪ねた記録。荘の郷「令和8年第一号記念新酒 くみたて」と、山かけマグロの肴。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600;800&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Google tag (gtag.js):GA4 測定ID G-143ZGRCX2E -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-143ZGRCX2E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-143ZGRCX2E');</script>
+<style>
+.article{max-width:760px;margin:0 auto;padding:40px 24px 80px}
+.article .meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px;font-size:13px;color:var(--muted)}
+.article .meta .tag{display:inline-block;font-size:11px;letter-spacing:.14em;color:var(--shu);border:1px solid var(--shu);padding:2px 8px}
+.article h1{font-family:var(--serif);font-size:clamp(26px,4.6vw,40px);line-height:1.4;margin:0 0 18px;font-weight:800}
+.article h1::after{content:"";display:block;width:56px;height:3px;background:var(--shu);margin-top:14px}
+.article .hero-img{width:100%;height:auto;display:block;margin:0 0 8px;border:1px solid var(--line)}
+.article figcaption{font-size:12px;color:var(--muted);margin:6px 0 28px;text-align:center}
+.article p{margin:0 0 1.4em}
+.article .lead{font-size:18px}
+.article figure{margin:28px 0}
+.article figure img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.article .byline{display:flex;gap:14px;align-items:center;margin:48px 0 0;padding:18px;border:1px solid var(--line);background:var(--card)}
+.article .byline img{width:64px;height:64px;object-fit:cover;border:1px solid var(--shu)}
+.article .byline p{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+
+<!-- 多言語:data-ko=韓国語、data-en=英語。app.jsで日本語(元の中身)と入れ替える。韓国語はネイティブチェック待ち -->
+
+<!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
+<div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="ag-title">
+  <div class="ag-box">
+    <span class="seal">酒</span>
+    <h2 id="ag-title" data-ko="20세 이상이십니까?" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="ag-text" data-ko="이 사이트는 사케에 관한 정보를 다루며, 20세 이상을 위한 사이트입니다. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다." data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="ag-btns">
+      <button class="btn" type="button" id="ag-yes" data-ko="예, 20세 이상입니다" data-en="Yes, I&#x27;m 20 or older">はい、20歳以上です</button>
+      <button class="btn ghost" type="button" id="ag-no" data-ko="아니요" data-en="No">いいえ</button>
+    </div>
+    <p class="ag-denied" id="ag-denied" hidden data-ko="20세 미만은 이 사이트를 이용하실 수 없습니다. 술은 20세가 된 후에." data-en="This site is not available to visitors under 20. Drink only when you are of legal age.">20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+  </div>
+</div>
+
+<div class="age-bar" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/index.html"><span class="seal">酒</span><span data-ko="구라메구리 반샤쿠초" data-en="Kura-meguri Banshakucho">蔵めぐり晩酌帖</span></a>
+    <nav>
+      <a href="/index.html" data-ko="홈" data-en="Home">ホーム</a><a href="/mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="/privacy.html" data-ko="개인정보" data-en="Privacy">プライバシー</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top" class="subpage">
+<article class="article">
+  <div class="meta"><span class="tag">酒蔵訪問記</span><span>2026.12.15</span><span>文:九十九 太郎</span></div>
+  <h1>最初の一本は地元の蔵から</h1>
+  <img class="hero-img" src="https://img.kurabanshaku.com/articles/saisho-no-ippon/1.webp" alt="荘の郷 くみたてと小鉢の肴" width="1600" height="1067">
+  <figcaption>荘の郷 令和8年第一号記念新酒 くみたて</figcaption>
+
+  <p class="lead">泉佐野唯一の酒蔵、北庄司酒造店の「荘の郷 令和8年第一号記念新酒 くみたて」。</p>
+  <!-- 元の文(直す前):北庄司酒造店様は大正10年(1921年)、初代・北庄司貞造さんが始めた蔵は、日本遺産「日根荘」の風景が残る日根野に、創業当時の木造蔵2棟を今も構えています。 -->
+  <p>北庄司酒造店は、大正10年(1921年)に初代・北庄司貞造さんが始めた蔵です。日本遺産「日根荘」の風景が残る日根野に、創業当時の木造蔵2棟を今も構えています。かつて大手への桶売りも担った蔵は、阪神・淡路大震災を機に「量より質」へ舵を切り、「佳い酒を少しずつ」をモットーに、全社員が全工程を昔ながらの手作業で造る酒造りを守り続けてきました。全国新酒鑑評会では令和5年・6年と2年連続で金賞を受賞しています。</p>
+
+  <figure><img src="https://img.kurabanshaku.com/articles/saisho-no-ippon/2.webp" alt="北庄司酒造店の門と蔵元直売所の看板" width="1600" height="1200" loading="lazy"><figcaption>北庄司酒造店(泉佐野市日根野)</figcaption></figure>
+  <figure><img src="https://img.kurabanshaku.com/articles/saisho-no-ippon/3.webp" alt="木造蔵の外観" width="1600" height="1200" loading="lazy"><figcaption>創業当時の木造蔵</figcaption></figure>
+  <figure><img src="https://img.kurabanshaku.com/articles/saisho-no-ippon/4.webp" alt="蔵元直売所の店内" width="1600" height="1200" loading="lazy"><figcaption>蔵元直売所</figcaption></figure>
+
+  <p>本日購入させていただいたお酒は生原酒なので少し度数が高め、飲みごたえのある一本。芳醇な香りが口の中に広がり、次の一杯がなかなか止まらなくなる。</p>
+
+  <figure><img src="https://img.kurabanshaku.com/articles/saisho-no-ippon/5.webp" alt="くみたてのラベルと小鉢" width="1600" height="1200" loading="lazy"><figcaption>今日の肴は山かけマグロ</figcaption></figure>
+
+  <p>今日の酒の肴は、オクラ・めかぶ・山芋の山かけマグロ。中トロの濃厚な味わいが、次の一杯へいざなう一品です。形は可愛くカラーはシックな小鉢でいただきます。</p>
+  <p>これから蔵などをめぐって、晩酌の記録とともに皆様にお送りしてまいります。</p>
+  <p>お酒は20歳になってから。</p>
+
+  <div class="byline">
+    <img src="/avatar.jpg" alt="九十九 太郎" width="64" height="64">
+    <p><strong>九十九 太郎(蔵めぐり晩酌帖)</strong><br>大阪から全国の酒蔵を巡り、日本酒の記録を発信しています。</p>
+  </div>
+  <p style="margin-top:28px"><a href="/index.html#latest">新着記事の一覧へ戻る</a></p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <p class="flinks"><a href="/index.html" data-ko="홈" data-en="Home">ホーム</a><a href="/mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="/privacy.html" data-ko="개인정보 처리방침" data-en="Privacy policy">プライバシーポリシー</a></p>
+    <p data-ko="© 2026 구라메구리 반샤쿠초|쓰쿠모 다로 / 본 사이트의 사진·글의 무단 전재 및 이용을 금합니다." data-en="© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
