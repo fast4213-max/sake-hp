@@ -170,3 +170,7 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
   body.menu-open nav a{margin:0 0 22px;font-size:22px;letter-spacing:.06em;color:var(--ink);font-weight:800}
   body.menu-open nav .lang{margin:12px 0 0}
 }
+
+/* PR表記の札(ウイスキーHPに合わせる) */
+.chip{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;padding:4px 12px;color:#fff;background:var(--shu);border-radius:2px}
+.hash{color:var(--muted);font-size:13px;margin-left:6px}
