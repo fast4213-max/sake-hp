@@ -28,6 +28,18 @@
   if(saved==='ko'||saved==='en')setLang(saved);
 
   // 年齢確認ゲート(自己申告。「はい」でそのブラウザに記憶)
+  // スマホ用メニュー(ハンバーガー)
+  var mb=document.querySelector('.menu-btn');
+  if(mb){
+    mb.addEventListener('click',function(){
+      var o=document.body.classList.toggle('menu-open');
+      mb.setAttribute('aria-expanded',o?'true':'false');
+    });
+    document.querySelectorAll('header.site nav a').forEach(function(l){
+      l.addEventListener('click',function(){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded','false');});
+    });
+  }
+
   var gate=document.getElementById('age-gate');
   var ok=false;try{ok=localStorage.getItem('age20')==='1';}catch(x){}
   if(gate&&!ok){gate.style.display='flex';root.classList.add('locked');}
