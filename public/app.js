@@ -15,6 +15,10 @@
       if(!i.hasAttribute('data-ja-alt'))i.setAttribute('data-ja-alt',i.alt);
       i.alt=i.getAttribute(l==='en'?'data-en-alt':'data-ja-alt');
     });
+    document.querySelectorAll('img[data-en-src]').forEach(function(i){
+      if(!i.hasAttribute('data-ja-src'))i.setAttribute('data-ja-src',i.getAttribute('src'));
+      i.setAttribute('src',i.getAttribute(l==='en'?'data-en-src':'data-ja-src'));
+    });
     document.title=meta[l].title;
     if(descEl)descEl.content=meta[l].desc;
     document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l);});
