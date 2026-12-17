@@ -36,33 +36,33 @@
 </head>
 <body>
 
-<!-- 多言語:data-ko=韓国語、data-en=英語。app.jsで日本語(元の中身)と入れ替える。韓国語はネイティブチェック待ち -->
+<!-- 多言語:data-en=英語。app.jsで日本語(元の中身)と入れ替える -->
 
 <!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
 <div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="ag-title">
   <div class="ag-box">
     <span class="seal">酒</span>
-    <h2 id="ag-title" data-ko="20세 이상이십니까?" data-en="Are you 20 or older?">20歳以上ですか?</h2>
-    <p class="ag-text" data-ko="이 사이트는 사케에 관한 정보를 다루며, 20세 이상을 위한 사이트입니다. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다." data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <h2 id="ag-title" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="ag-text" data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
     <div class="ag-btns">
-      <button class="btn" type="button" id="ag-yes" data-ko="예, 20세 이상입니다" data-en="Yes, I&#x27;m 20 or older">はい、20歳以上です</button>
-      <button class="btn ghost" type="button" id="ag-no" data-ko="아니요" data-en="No">いいえ</button>
+      <button class="btn" type="button" id="ag-yes" data-en="Yes, I&#x27;m 20 or older">はい、20歳以上です</button>
+      <button class="btn ghost" type="button" id="ag-no" data-en="No">いいえ</button>
     </div>
-    <p class="ag-denied" id="ag-denied" hidden data-ko="20세 미만은 이 사이트를 이용하실 수 없습니다. 술은 20세가 된 후에." data-en="This site is not available to visitors under 20. Drink only when you are of legal age.">20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
-    <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    <p class="ag-denied" id="ag-denied" hidden data-en="This site is not available to visitors under 20. Drink only when you are of legal age.">20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
   </div>
 </div>
 
-<div class="age-bar" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+<div class="age-bar" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
 
 <header class="site">
   <div class="wrap">
-    <a class="logo" href="/index.html"><span class="seal">酒</span><span data-ko="구라메구리 반샤쿠초" data-en="Kura-meguri Banshakucho">蔵めぐり晩酌帖</span></a>
+    <a class="logo" href="/index.html"><span class="seal">酒</span><span data-en="Kura-meguri Banshakucho">蔵めぐり晩酌帖</span></a>
     <nav>
-      <a href="/index.html" data-ko="홈" data-en="Home">ホーム</a><a href="/mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="/privacy.html" data-ko="개인정보" data-en="Privacy">プライバシー</a>
-      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+      <a href="/index.html" data-en="Home">ホーム</a><a href="/mediakit.html" data-en="Media kit">メディアキット</a><a href="/privacy.html" data-en="Privacy">プライバシー</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
     </nav>
-    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
     <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -100,9 +100,9 @@
 
 <footer>
   <div class="wrap">
-    <div class="age" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
-    <p class="flinks"><a href="/index.html" data-ko="홈" data-en="Home">ホーム</a><a href="/mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="/privacy.html" data-ko="개인정보 처리방침" data-en="Privacy policy">プライバシーポリシー</a></p>
-    <p data-ko="© 2026 구라메구리 반샤쿠초|쓰쿠모 다로 / 본 사이트의 사진·글의 무단 전재 및 이용을 금합니다." data-en="© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+    <div class="age" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <p class="flinks"><a href="/index.html" data-en="Home">ホーム</a><a href="/mediakit.html" data-en="Media kit">メディアキット</a><a href="/privacy.html" data-en="Privacy policy">プライバシーポリシー</a></p>
+    <p data-en="© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
   </div>
 </footer>
 
