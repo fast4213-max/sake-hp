@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-en="Kura-meguri Banshakucho | A documentary media connecting sake breweries with the next generation of sake fans" data-desc-en="A documentary media connecting sake breweries with the next generation of sake fans. PR, press and event collaboration inquiries welcome.">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>蔵めぐり晩酌帖|酒蔵と次世代の日本酒ファンをつなぐ記録メディア</title>
+<meta name="claude:search" content="日本酒の発信者向け企業用ホームページ(日本語/英語切り替え付き)。酒蔵の記録メディアとして、新着記事、ジャンル、プロフィール、企業の方へ、PR表記と飲酒配慮の方針、問い合わせ枠を並べた1ページ構成。和紙色の地に藍と朱を使った和風の配色で、仮置きの数字は朱のマーカーで表示。メディアキット、ポートフォリオサイトとも呼べる。">
+<meta name="description" content="酒蔵と次世代の日本酒ファンをつなぐ記録メディア。取材・PR・イベント協力のご相談はこちら。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600;800&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Google tag (gtag.js):GA4 測定ID G-143ZGRCX2E -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-143ZGRCX2E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-143ZGRCX2E');</script>
+</head>
+<body>
+
+<!-- 多言語:data-en=英語。JSで日本語(元の中身)と入れ替える -->
+
+<!-- 年齢確認(20歳以上)。ゲート文は日/韓/英。「はい」を押すとこの端末に記憶(localStorage) -->
+<div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="ag-title">
+  <div class="ag-box">
+    <span class="seal">酒</span>
+    <h2 id="ag-title" data-en='Are you 20 or older?'>20歳以上ですか?</h2>
+    <p class="ag-text" data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="ag-btns">
+      <button type="button" id="ag-yes" class="btn" data-en="Yes, I'm 20 or older">はい、20歳以上です</button>
+      <button type="button" id="ag-no" class="btn ghost" data-en='No'>いいえ</button>
+    </div>
+    <p class="ag-denied" id="ag-denied" hidden data-en="This site is not available to visitors under 20. Drink only when you are of legal age.">20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <span class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button>
+    </span>
+  </div>
+</div>
+
+<div class="age-bar" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="seal">酒</span><span data-en='Kura-meguri Banshakucho'>蔵めぐり晩酌帖</span></a>
+    <nav>
+      <a href="#latest" data-en='Latest'>新着記事</a>
+      <a href="#genres" data-en='Genres'>ジャンル</a>
+      <a href="#business" data-en='For business'>企業の方へ</a>
+      <a href="#contact" data-en='Contact'>お問い合わせ</a>
+      <span class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button>
+      </span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language">
+      <button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button>
+    </span>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <h1 class="vtitle" data-en='Walk the sakagura. Record them.'>酒蔵を歩き、記す。</h1>
+    <div>
+      <p class="eyebrow">SAKAGURA JOURNAL</p>
+      <p class="catch" data-en='A documentary media connecting sake breweries with the next generation of sake fans'>酒蔵と次世代の日本酒ファンをつなぐ記録メディア</p>
+      <p class="lead" data-en='I visit sake breweries across Japan and record them in photos, maps and stories. By turning sake into something you can choose and actually go visit, I bring the appeal of breweries to a new readership in their 20s and 30s.'>全国の酒蔵を訪ね、写真と地図と物語で記録。日本酒を「選べる・行ける」に変える発信で、20〜30代の新しい読者に酒蔵の魅力を届けます。</p>
+      <a class="btn" href="#about" data-en='About Kura-meguri Banshakucho'>蔵めぐり晩酌帖について</a>
+      <a class="btn ghost" href="#contact" data-en='PR &amp; Press Inquiries'>PR・取材のご相談</a>
+    </div>
+    <div class="avatar-slot"><span class="stamp">酒</span><img src="avatar.jpg" alt="水彩画風のイラストアバター。藍色の円を背に、緑のマフラーと和装で酒杯を手にほほえむ男性。上に「蔵」の字" width="1080" height="1080" data-en-alt="Watercolor-style illustrated avatar: a smiling man in a green scarf and Japanese-style clothing holding a sake cup, against an indigo circle with the character 蔵 above"></div>
+  </div>
+</div>
+
+<div class="ticker"><div>酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ 酒蔵 ・ 新酒 ・ 酒蔵開き ・ 日本酒 ・ </div></div>
+
+<section id="latest">
+  <div class="wrap">
+    <p class="idx">壱</p>
+    <h2>LATEST</h2>
+    <p class="sub" data-en="Articles are published on this site">記事はこのサイトで公開します</p>
+    <div class="pgrid">
+      <a class="pcard" href="/articles/saisho-no-ippon">
+        <span class="pthumb"><img src="https://img.kurabanshaku.com/articles/saisho-no-ippon/2.webp" alt="北庄司酒造店の門" data-en-alt="The gate of Kitashoji Shuzoten" width="1477" height="1108" loading="lazy"></span>
+        <span class="pbody"><span class="pmeta"><span class="tag" data-en="Brewery visit">酒蔵訪問記</span><span class="pdate">2026.12.15</span></span>
+        <strong class="ptitle" data-en="Our First Bottle, from the Local Brewery">最初の一本は地元の蔵から</strong>
+        <span class="psum" data-en="A visit to Kitashoji Shuzoten, the only sake brewery in Izumisano, and a bottle of &quot;Shono-Sato Kumitate&quot; with a tuna yamakake appetizer.">泉佐野唯一の酒蔵、北庄司酒造店を訪ねて。「荘の郷 くみたて」と山かけマグロの晩酌の記録。</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="genres" class="alt">
+  <div class="wrap">
+    <p class="idx">弐</p>
+    <h2>GENRES</h2>
+    <p class="sub" data-en="Find articles by genre (coming in stages)">ジャンル別に記事を探す(順次公開)</p>
+    <div class="grid genre-grid">
+      <div class="card genre"><h3 data-en="Brewery visits">酒蔵訪問記</h3><p data-en="Photos and records from breweries I actually visited">実際に訪れた酒蔵の写真と記録</p><span class="tag" data-en="Coming soon">準備中</span></div>
+      <div class="card genre"><h3 data-en="Tastings & reviews">飲み比べ・レビュー</h3><p data-en="Comparison data on taste and price">味と価格の比較データ</p><span class="tag" data-en="Coming soon">準備中</span></div>
+      <div class="card genre"><h3 data-en="Seasons & food">季節と食</h3><p data-en="Seasonal sake and pairing ideas with small dishes and tableware">旬の酒と、肴・器との組み合わせの提案</p><span class="tag" data-en="Coming soon">準備中</span></div>
+      <div class="card genre"><h3 data-en="Sake basics">はじめての日本酒</h3><p data-en="Labels and terms explained for beginners">ラベルや用語を、初心者にも分かる言葉で解説</p><span class="tag" data-en="Coming soon">準備中</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="idx">参</p>
+    <h2>ABOUT</h2>
+    <p class="sub" data-en='Profile'>プロフィール</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3 data-en='Kura-meguri Banshakucho|Tsukumo Taro'>蔵めぐり晩酌帖|九十九 太郎</h3>
+        <p data-en="Based in Osaka, I tour sake breweries across Japan and share records that make sake something you can choose and go visit on Instagram, Threads, X, LINE Official Account and note.">大阪から全国の酒蔵を巡り、日本酒を「選べる・行ける」に変える記録を、Instagram・Threads・X・LINE公式アカウント・noteで発信しています。</p>
+      </div>
+      <div class="card">
+        <h3 data-en='What I Focus On'>発信の軸</h3>
+        <ul class="check">
+          <li data-en='First-hand experience: photos and records from breweries I actually visited'>一次体験:実際に訪れた酒蔵の写真と記録</li>
+          <li data-en='Translating knowledge: labels and terms explained for beginners'>知識の翻訳:ラベルや用語を、初心者にも分かる言葉で解説</li>
+          <li data-en='Seasons and food: seasonal sake and pairing ideas'>季節と食:旬の酒と、料理との組み合わせの提案</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="business" class="alt">
+  <div class="wrap">
+    <h2>FOR BUSINESS</h2>
+    <p class="sub" data-en="For companies and organizations ― PR, press and event collaboration inquiries are welcome">企業・団体のご担当者さまへ ― PR・取材・イベント協力のご相談を受け付けています</p>
+    <p><a href="/mediakit" class="btn" data-en="Media kit">メディアキット</a><a href="#contact" class="btn ghost" data-en="Contact">お問い合わせ</a></p>
+  </div>
+</section>
+
+<section id="numbers">
+  <div class="wrap">
+    <p class="idx">肆</p>
+    <h2>AUDIENCE</h2>
+    <p class="sub" data-en="Numbers by platform and reader profile ― Actual figures will be posted as soon as tallying is complete">媒体別の数字・読者属性 ― 集計が終わり次第、実数を掲載します</p>
+    <div class="card" style="text-align:center;padding:48px 24px;margin:24px 0">
+      <p class="eyebrow" style="margin:0 0 12px" data-en="COMING SOON">COMING SOON 準備中</p>
+      <p style="margin:0" data-en="Figures and reader profile are being tallied. They will be posted as soon as they are ready.">現在、集計中です。数字と読者属性がそろい次第、掲載します。</p>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="alt">
+  <div class="wrap">
+    <p class="idx">伍</p>
+    <h2>WORKS</h2>
+    <p class="sub" data-en='Results &amp; Case Studies'>実績・事例</p>
+    <div class="card"><p data-en="Coming soon">準備中</p></div>
+    <p class="note" data-en='Until I have client work, I will show self-initiated posts and articles. Clients are named only with their permission.'>案件実績がない間は、自主企画の投稿・記事を掲載します。相手先の掲載は許可を得た場合のみです。</p>
+  </div>
+</section>
+
+<!-- MENU(料金表)は一旦非表示。戻すときはこのコメントを外す
+<section id="menu">
+  <div class="wrap">
+    <p class="idx">陸</p>
+    <h2>MENU</h2>
+    <p class="sub" data-en='Menu &amp; Pricing ― Quotes are provided individually based on the scope of work'>メニューと料金 ― 内容に応じて個別にお見積もりします</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th data-en='Menu'>メニュー</th><th data-en='Details'>内容</th><th data-en='Price'>料金</th></tr>
+      <tr><td data-en='Instagram feed post'>Instagram フィード投稿</td><td data-en='One photo / infographic carousel post'>写真・図解カルーセル1投稿</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Instagram Reel'>Instagram リール</td><td data-en='Shooting and editing included, 1 video'>撮影・編集込み、1本</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Instagram Stories'>Instagram ストーリーズ</td><td data-en='One set (multiple frames)'>1回分(複数枚可)</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='note article'>note 記事</td><td data-en='Feature or visit report, 1 article'>取材記事・訪問記、1本</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Threads post'>Threads 投稿</td><td data-en='Text or image post, 1 post'>テキスト・画像投稿、1件</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Open-brewery &amp; event promotion and attendance report'>酒蔵開き・イベント告知と来場レポート</td><td data-en='Promotional post and on-the-day report (travel and accommodation at cost)'>告知投稿と当日のレポート(交通費・宿泊費は実費)</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Brewery visit &amp; coverage report'>酒蔵取材・訪問レポート</td><td data-en='On-site visit with a post or article (travel and accommodation at cost)'>現地取材と、投稿・記事での紹介(交通費・宿泊費は実費)</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Product provision &amp; review'>商品提供・レビュー</td><td data-en='Review of the provided product'>提供いただいた商品のレビュー</td><td data-en='Quote on request'>お見積もり</td></tr>
+      <tr><td data-en='Secondary use'>二次利用</td><td data-en='Reuse of photos and videos in ads or your own site'>広告・自社サイトなどへの写真・動画の転用</td><td data-en='Quote on request'>お見積もり</td></tr>
+    </table>
+    </div>
+    <p class="note" data-en="* Quotes are provided individually based on the content, timing, platform and scope of secondary use. Feel free to share your budget. * Even for product provision or unpaid requests, I always add a PR disclosure.">※ 内容・時期・媒体・二次利用の範囲に応じて、個別にお見積もりします。ご予算もお気軽にご相談ください。 ※ 商品提供・無償でのご依頼でも、PR表記を付けます。</p>
+  </div>
+</section>
+-->
+
+<section id="policy" class="alt">
+  <div class="wrap">
+    <p class="idx">陸</p>
+    <h2>POLICY</h2>
+    <p class="sub" data-en='PR Disclosure &amp; Responsible Drinking Policy'>PR表記と飲酒配慮の方針</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3 data-en='PR disclosure'>PR表記</h3>
+        <p class="prline" data-en="Articles and posts made on request or with provided products are labeled “PR” at the very start. Articles carry this label:">ご依頼・商品提供を受けた記事・投稿は、冒頭に「PR」と明示します。記事には、次の表示を付けます:</p>
+        <p><span class="chip pr" data-en="Sponsored">記事広告</span> <span class="hash">#PR</span></p>
+        <ul class="check">
+          <li data-en='I also use each platform’s paid-partnership label'>各媒体のタイアップ表示機能も使用します</li>
+          <li data-en='Impressions are written in my own words, and facts are published after checking sources'>感想は自分の言葉で書き、事実は出典を確認して掲載します</li>
+          <li data-en='Pre-publication review is for correcting factual errors only'>内容の事前確認は事実誤認のチェックを目的とします</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-en='Responsible drinking'>飲酒への配慮</h3>
+        <ul class="check">
+          <li data-en='No content aimed at people under 20'>20歳未満の方に向けた表現は行いません</li>
+          <li data-en='Each post carries a notice such as “Drink only when you are of legal age”'>各投稿に「お酒は20歳になってから」等の注意表示を入れます</li>
+          <li data-en='Age restrictions are applied to paid-partnership posts on Instagram and other platforms that support them'>Instagramなど、年齢制限を設定できるSNSのタイアップ投稿には年齢制限を設定します</li>
+          <li data-en='No content that suggests pressuring others to drink, heavy drinking or chugging'>飲酒の強要・多量飲酒・一気飲みを連想させる表現はしません</li>
+          <li data-en='No posts that encourage reselling or speculation'>転売や投機をあおる投稿はしません</li>
+          <li data-en='No claims that sake is good for health or has other effects'>「健康によい」など、効能を断定する表現はしません</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note" data-en='If your company has its own guidelines, please let me know in advance.'>貴社・貴団体の独自ガイドラインがある場合は、事前にお知らせください。</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="idx">漆</p>
+    <h2>CONTACT</h2>
+    <p class="sub" data-en='Contact ― PR, press, event collaboration and media kit requests'>お問い合わせ ― PR・取材・イベント協力・メディアキットのご依頼</p>
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfdGoxpzksqkqrLTgcL2kTkTc02pnAS3IedEstUbMrPEM-C6Q/viewform?embedded=true" title="お問い合わせフォーム" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0" loading="lazy" style="border:1px solid var(--ai);background:#fff;margin:24px 0 8px">読み込んでいます…</iframe>
+    <p style="margin:8px 0 24px"><a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfdGoxpzksqkqrLTgcL2kTkTc02pnAS3IedEstUbMrPEM-C6Q/viewform" target="_blank" rel="noopener" data-en="If the form does not show, open it in a new tab">フォームが表示されないときは、別のタブで開く</a></p>
+    <p class="note" data-en="The form is provided by Google Forms. For how your information is handled, please see the &lt;a href=&quot;privacy.html&quot;&gt;Privacy policy&lt;/a&gt;.">フォームはGoogleフォームです。入力いただく情報の取り扱いは、<a href="/privacy">プライバシーポリシー</a>をご確認ください。</p>
+    <p data-en='Email: <a href="mailto:kurabanshaku@gmail.com">kurabanshaku@gmail.com</a>'>メールでのご連絡:<a href="mailto:kurabanshaku@gmail.com">kurabanshaku@gmail.com</a></p>
+    <p class="note" data-en='<a href="/mediakit">Media kit</a> / <a href="/privacy">Privacy policy</a> / Social: <a href="https://www.instagram.com/kurabanshaku/" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.threads.com/@kurabanshaku" target="_blank" rel="noopener">Threads</a>, <a href="https://x.com/kurabanshaku" target="_blank" rel="noopener">X</a>, <a href="https://lin.ee/Rxj6Cr5" target="_blank" rel="noopener">LINE Official Account</a>, <a href="https://note.com/kurabanshaku" target="_blank" rel="noopener">note</a>'><a href="/mediakit">メディアキット</a> / <a href="/privacy">プライバシーポリシー</a> / SNS:<a href="https://www.instagram.com/kurabanshaku/" target="_blank" rel="noopener">Instagram</a>・<a href="https://www.threads.com/@kurabanshaku" target="_blank" rel="noopener">Threads</a>・<a href="https://x.com/kurabanshaku" target="_blank" rel="noopener">X</a>・<a href="https://lin.ee/Rxj6Cr5" target="_blank" rel="noopener">LINE公式アカウント</a>・<a href="https://note.com/kurabanshaku" target="_blank" rel="noopener">note</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-en='Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.'>お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <p class="flinks"><a href="/" data-en='Home'>ホーム</a><a href="/mediakit" data-en='Media kit'>メディアキット</a><a href="/privacy" data-en='Privacy policy'>プライバシーポリシー</a></p>
+    <p data-en='© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.'>© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
