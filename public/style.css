@@ -187,3 +187,6 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .ptitle{font-family:var(--serif);font-size:17px;line-height:1.5}
 .psum{font-size:13px;line-height:1.7;color:var(--muted)}
 @media(max-width:560px){.pgrid{grid-template-columns:repeat(2,1fr);gap:12px}.pbody{padding:10px 10px 14px}.ptitle{font-size:14px}.psum{font-size:12px}.pmeta{font-size:11px;gap:6px}}
+
+a.card.genre{display:block;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+a.card.genre:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,58,95,.12)}

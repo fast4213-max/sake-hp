@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-en="All articles | Kura-meguri Banshakucho" data-desc-en="All articles by Kura-meguri Banshakucho, a documentary media about sake breweries. Browse by genre.">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://kurabanshaku.com/articles/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>記事一覧|蔵めぐり晩酌帖</title>
+<meta name="description" content="蔵めぐり晩酌帖の記事一覧。酒蔵訪問記、飲み比べ・レビュー、季節と食、はじめての日本酒のジャンルから探せます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="蔵めぐり晩酌帖">
+<meta property="og:title" content="記事一覧|蔵めぐり晩酌帖">
+<meta property="og:description" content="酒蔵訪問記、飲み比べ・レビュー、季節と食、はじめての日本酒。ジャンルから記事を探せます。">
+<meta property="og:url" content="https://kurabanshaku.com/articles/">
+<meta property="og:image" content="https://img.kurabanshaku.com/articles/saisho-no-ippon/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600;800&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Google tag (gtag.js):GA4 測定ID G-143ZGRCX2E -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-143ZGRCX2E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-143ZGRCX2E');</script>
+<style>
+.alist{max-width:1040px;margin:0 auto;padding:40px 24px 80px}
+.alist h1{font-family:var(--serif);font-size:clamp(26px,4.6vw,38px);margin:0 0 6px;font-weight:800}
+.alist h1::after{content:"";display:block;width:56px;height:3px;background:var(--shu);margin-top:14px}
+.alist .sub{color:var(--muted);font-size:14px;margin:14px 0 22px}
+.gchips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.gchips a{font-size:13px;padding:5px 14px;border:1px solid var(--line);color:var(--muted);text-decoration:none;background:var(--card)}
+.gchips a.on{border-color:var(--shu);color:var(--shu)}
+.aempty{color:var(--muted);padding:28px 0;text-align:center}
+</style>
+</head>
+<body>
+
+<!-- 多言語:data-en=英語。app.jsで日本語(元の中身)と入れ替える -->
+
+<!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
+<div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="ag-title">
+  <div class="ag-box">
+    <span class="seal">酒</span>
+    <h2 id="ag-title" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="ag-text" data-en="This site covers sake and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトは日本酒に関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="ag-btns">
+      <button class="btn" type="button" id="ag-yes" data-en="Yes, I&#x27;m 20 or older">はい、20歳以上です</button>
+      <button class="btn ghost" type="button" id="ag-no" data-en="No">いいえ</button>
+    </div>
+    <p class="ag-denied" id="ag-denied" hidden data-en="This site is not available to visitors under 20. Drink only when you are of legal age.">20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
+  </div>
+</div>
+
+<div class="age-bar" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="seal">酒</span><span data-en="Kura-meguri Banshakucho">蔵めぐり晩酌帖</span></a>
+    <nav>
+      <a href="/" data-en="Home">ホーム</a><a href="/mediakit" data-en="Media kit">メディアキット</a><a href="/privacy" data-en="Privacy">プライバシー</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top" class="subpage">
+<div class="alist">
+  <h1 data-en="All articles">記事一覧</h1>
+  <p class="sub" data-en="Find articles by genre.">ジャンルで絞って記事を探せます。</p>
+  <div class="gchips" id="gchips"><a href="/articles/" data-g="all" data-en="All">すべて</a><a href="/articles/?genre=visit" data-g="visit" data-en="Brewery visits">酒蔵訪問記</a><a href="/articles/?genre=review" data-g="review" data-en="Tastings &amp; reviews">飲み比べ・レビュー</a><a href="/articles/?genre=season" data-g="season" data-en="Seasons &amp; food">季節と食</a><a href="/articles/?genre=basics" data-g="basics" data-en="Sake basics">はじめての日本酒</a></div>
+  <div class="pgrid" id="plist">
+      <a class="pcard" data-genre="visit" href="/articles/saisho-no-ippon">
+        <span class="pthumb"><img src="https://img.kurabanshaku.com/articles/saisho-no-ippon/2.webp" alt="北庄司酒造店の門" data-en-alt="The gate of Kitashoji Shuzoten" width="1477" height="1108" loading="lazy"></span>
+        <span class="pbody"><span class="pmeta"><span class="tag" data-en="Brewery visit">酒蔵訪問記</span><span class="pdate">2026.12.18</span></span>
+        <strong class="ptitle" data-en="Our First Bottle, from the Local Brewery">最初の一本は地元の蔵から</strong>
+        <span class="psum" data-en="A visit to Kitashoji Shuzoten, the only sake brewery in Izumisano, and a bottle of &quot;Shono-Sato Kumitate&quot; with a tuna yamakake appetizer.">泉佐野唯一の酒蔵、北庄司酒造店を訪ねて。「荘の郷 くみたて」と山かけマグロの晩酌の記録。</span></span>
+      </a>
+  </div>
+  <p class="aempty" id="aempty" hidden data-en="Articles in this genre are coming soon.">このジャンルの記事は準備中です。</p>
+</div>
+</main>
+<script>
+(function(){
+  var g=(new URLSearchParams(location.search).get('genre'))||'all';
+  document.querySelectorAll('#gchips a').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-g')===g);});
+  var n=0;document.querySelectorAll('#plist .pcard').forEach(function(c){var ok=(g==='all'||c.getAttribute('data-genre')===g);c.style.display=ok?'':'none';if(ok)n++;});
+  document.getElementById('aempty').hidden=n>0;
+})();
+</script>
+
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <p class="flinks"><a href="/" data-en="Home">ホーム</a><a href="/mediakit" data-en="Media kit">メディアキット</a><a href="/privacy" data-en="Privacy policy">プライバシーポリシー</a></p>
+    <p data-en="© 2026 Kura-meguri Banshakucho|Tsukumo Taro / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蔵めぐり晩酌帖|九十九 太郎 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
